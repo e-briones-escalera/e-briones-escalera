@@ -31,10 +31,8 @@ Currently learning C++ and deepening my Blueprint knowledge through structured c
 <h2>📧Get in touch!</h2>
 
 [<img align="left" alt="EstefaniaBriones | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
-[<img align="left" alt="EstefaniaBriones | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
 [<img align="left" alt="EstefaniaBriones | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
 
 [youtube]: https://www.youtube.com/@9Csound
 [instagram]: https://www.instagram.com/9csound/
-[linkedin]: https://www.linkedin.com/in/e-briones-escalera/
 
