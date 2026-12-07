@@ -1,4 +1,4 @@
-<h1>Welcome! I'm Estefania <br/><a href="https://www.9csound.com/contact-me">Audio Engineer</a> and <a href="https://www.linkedin.com/in/e-briones-escalera/">Technical Sound Designer</a> 
+<h1>Welcome! I'm Estefania <br/> Audio Engineer</a> and Technical Sound Designer</a> 
 
 <h4>What you'll find here:</h4> This is my curated collection of a series of technical projects and audio systems focused on adaptive audio, trigger logic, real-time feedback, and procedural sound. From sound-driven mechanics to custom analysis tools and experiments in gameplay audio, everything here was designed and implemented by me. Whether you arrived from my demo reel, website, or just stumbled in, thank you for checking out my work! I hope you find something useful, inspiring, or just plain cool. Feel free to explore, and reach out if you’d like to know more about any of these!
 
